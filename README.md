@@ -24,7 +24,7 @@ El proyecto incluye validaciones de datos, manejo de excepciones personalizado y
 
 **1. Clonar el Repositorio:**
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone https://github.com/JereBon/tp-productos-api-bontorno
 cd tp-productos-api-main
 ```
 
